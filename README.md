@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-West Kite is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://westkite.com
+West Kite provides a comprehensive US real‑estate and geospatial data API that aggregates property records, parcel boundaries, building footprints, ownership information, aerial imagery, risk and environmental data, permits, zoning, and more. Each field includes provenance from public sources, enabling developers to build applications for property research, market analysis, risk assessment, and compliance with reliable, up‑to‑date datasets delivered via a RESTful API.
+
+**Areas:** Company · RealEstate · Geospatial · DataAPI · Property · Analytics
+
+## West Kite on APIs.io
+
+Everything profiled for West Kite is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/westkite/](https://apis.io/providers/westkite/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [West Kite Account API](https://apis.io/apis/westkite/westkite-account-api/) — The Account API from West Kite, for account.
+- [West Kite Agent API](https://apis.io/apis/westkite/westkite-agent-api/) — The Agent API from West Kite, for agent.
+- [West Kite Find API](https://apis.io/apis/westkite/westkite-find-api/) — The Find API from West Kite, for find.
+- [West Kite Meta API](https://apis.io/apis/westkite/westkite-meta-api/) — The Meta API from West Kite, for meta.
+- [West Kite OAuth API](https://apis.io/apis/westkite/westkite-oauth-api/) — The Oauth API from West Kite, for oauth.
+- [West Kite Places API](https://apis.io/apis/westkite/westkite-places-api/) — The Places API from West Kite, for places.
+- [West Kite Properties API](https://apis.io/apis/westkite/westkite-properties-api/) — The Properties API from West Kite, for properties.
+- [West Kite Public API](https://apis.io/apis/westkite/westkite-public-api/) — The Public API from West Kite, for public.
+- [West Kite Research API](https://apis.io/apis/westkite/westkite-research-api/) — The Research API from West Kite, for research.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [West Kite Agentic Access](https://apis.io/agentic-access/westkite/westkite-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AffordableProgram](https://apis.io/schemas/westkite/westkite-affordable-program/)
+- [CatalogSource](https://apis.io/schemas/westkite/westkite-catalog-source/)
+- [Establishment](https://apis.io/schemas/westkite/westkite-establishment/)
+- [Property](https://apis.io/schemas/westkite/westkite-property/)
+- [PropertyRecord](https://apis.io/schemas/westkite/westkite-property-record/)
+- [PropertySummary](https://apis.io/schemas/westkite/westkite-property-summary/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Westkite Context](https://apis.io/jsonld/westkite/westkite-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [West Kite API Rules](https://apis.io/rules/westkite/westkite-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [West Kite Authentication](https://apis.io/security/westkite/westkite-authentication/)
+- [West Kite Domain Security](https://apis.io/security/westkite/westkite-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [West Kite Plans Pricing](https://apis.io/plans/westkite/westkite-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://westkite.com)
+- [Documentation](https://westkite.com/docs/api)
+- [Getting started](https://westkite.com/docs/api/quickstart)
+- [API reference](https://westkite.com/docs/api)
+- [Pricing](https://westkite.com/pricing)
+- [Support](https://westkite.com/support)
+- [Blog](https://westkite.com/blog)
+- [Terms of service](https://westkite.com/terms)
+- [Privacy policy](https://westkite.com/privacy)
+- [GitHub](https://github.com/west-kite-org)
+
+## API Evangelist rating
+
+**Kin Score 58.8** — strong · rubric 0.30.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 65.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 68.3 |
+| Access clarity | 48.5 |
+
+**Agent readiness 65.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/westkite/](https://apis.io/providers/westkite/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for West Kite: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/westkite/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
