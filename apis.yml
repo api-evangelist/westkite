@@ -1,0 +1,31 @@
+aid: westkite
+name: West Kite
+description: 'West Kite is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/westkite/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-05'
+modified: '2026-12-05'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://westkite.com
+- type: Documentation
+  url: https://westkite.com/docs/api
+x-submission-notes: US real estate/geospatial data API (property, sales, zoning, permits, risk) joining
+  many public sources with per-field provenance -- aggregates/joins beyond sources; OpenAPI at api.westkite.com/v1/openapi.json
+  + MCP
+x-submission-probe: 'root 200 234155b ->westkite.com/ | fake 404 0b ->westkite.com/zzz-not-a-real-path-9137
+  | oas 404 0b ->westkite.com/openapi.json | llms 200 16932b ->westkite.com/llms.txt | docs 200 193194b
+  ->westkite.com/docs/api '
